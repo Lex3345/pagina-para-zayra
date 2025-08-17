@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cajeta Hacienda real</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero {
+            background: linear-gradient(#CBAD75,#CAAA73)('https://placehold.co/1920x1080') no-repeat center center;
+            background-size: cover;
+        }
+        
+        .menu-item {
+            transition: all 0.3s ease;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-item {
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-amber-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-black shadow-md fixed w-full z-10>
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo placeholder - replace with your logo -->
+                <div class="flex items-center">
+                    <img src="https://placehold.co/150x60" alt="Coffee shop logo - warm brown color with coffee cup illustration and business name" class="h-12">
+                </div>
+                
+                <!-- Navigation Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-amber-900 font-medium hover:text-amber-700">Home</a>
+                    <a href="#menu" class="text-amber-900 font-medium hover:text-amber-700">Menu</a>
+                    <a href="#about" class="text-amber-900 font-medium hover:text-amber-700">About Us</a>
+                    <a href="#gallery" class="text-amber-900 font-medium hover:text-amber-700">Gallery</a>
+                    <a href="#contact" class="text-amber-900 font-medium hover:text-amber-700">Contact</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button class="md:hidden focus:outline-none" id="menu-btn">
+                    <svg class="w-6 h-6 text-amber-900" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden flex flex-col space-y-2 mt-4" id="mobile-menu">
+                <a href="#home" class="text-amber-900 font-medium hover:text-amber-700">Home</a>
+                <a href="#menu" class="text-amber-900 font-medium hover:text-amber-700">Menu</a>
+                <a href="#about" class="text-amber-900 font-medium hover:text-amber-700">About Us</a>
+                <a href="#gallery" class="text-amber-900 font-medium hover:text-amber-700">Gallery</a>
+                <a href="#contact" class="text-amber-900 font-medium hover:text-amber-700">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero min-h-screen flex items-center justify-center text-white pt-24">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">El mejor café selecto</h1>
+            <p class="text-xl md:text-2xl mb-8">Café de especialidad elaborado con amor en cada taza </p>
+            <a href="#menu" class="bg-amber-700 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full transition duration-300 inline-block">View Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-amber-900">Nuestro-2 Menu</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Coffee Items -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden menu-item">
+                    <img src="https://placehold.co/600x400" alt="Top-down view of specialty coffee drinks with latte art" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-amber-800">Coffee Selection</h3>
+                        <ul class="space-y-2">
+                            <li class="flex justify-between"><span>Espresso</span> <span>$2.50</span></li>
+                            <li class="flex justify-between"><span>Latte</span> <span>$3.50</span></li>
+                            <li class="flex justify-between"><span>Cappuccino</span> <span>$3.50</span></li>
+                            <li class="flex justify-between"><span>Americano</span> <span>$3.00</span></li>
+                            <li class="flex justify-between"><span>Mocha</span> <span>$4.00</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Pastry Items -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden menu-item">
+                    <img src="https://placehold.co/600x400" alt="Assortment of fresh pastries on wooden board" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-amber-800">Fresh Bakes</h3>
+                        <ul class="space-y-2">
+                            <li class="flex justify-between"><span>Croissant</span> <span>$3.00</span></li>
+                            <li class="flex justify-between"><span>Danish</span> <span>$3.50</span></li>
+                            <li class="flex justify-between"><span>Muffin</span> <span>$3.00</span></li>
+                            <li class="flex justify-between"><span>Scone</span> <span>$2.50</span></li>
+                            <li class="flex justify-between"><span>Cinnamon Roll</span> <span>$4.00</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Specialties -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden menu-item">
+                    <img src="https://placehold.co/600x400" alt="Seasonal specialty drinks and treats" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-amber-800">Seasonal Specials</h3>
+                        <ul class="space-y-2">
+                            <li class="flex justify-between"><span>Pumpkin Spice Latte</span> <span>$4.50</span></li>
+                            <li class="flex justify-between"><span>Matcha Latte</span> <span>$4.00</span></li>
+                            <li class="flex justify-between"><span>Apple Turnover</span> <span>$3.75</span></li>
+                            <li class="flex justify-between"><span>Eggnog Latte</span> <span>$4.50</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-amber-100 py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <img src="https://placehold.co/800x600" alt="Coffee bar with barista preparing drinks in a cozy cafe setting" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-amber-900">Our Story</h2>
+                    <p class="text-lg mb-6">Founded in [YEAR], our coffee shop began as a dream to create a community space where people could enjoy high-quality coffee and homemade pastries in a warm, welcoming environment.</p>
+                    <p class="text-lg mb-6">We source our beans directly from ethical growers around the world and roast them locally to ensure freshness and flavor. Our bakes are made from scratch every morning using the finest ingredients.</p>
+                    <h3 class="text-xl font-bold mb-4 text-amber-800">Our Values</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-amber-700 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Commitment to quality ingredients</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-amber-700 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Sustainable and ethical sourcing</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-amber-700 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span>Community engagement and support</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-amber-900">What Our Customers Say</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/100x100" alt="Portrait of Sarah Johnson - happy customer" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Sarah Johnson</h4>
+                            <p class="text-sm text-gray-600">Local Artist</p>
+                        </div>
+                    </div>
+                    <p>"The best latte I've ever had! The atmosphere is perfect for getting creative work done."</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/100x100" alt="Portrait of Michael Chen - regular customer" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Michael Chen</h4>
+                            <p class="text-sm text-gray-600">Regular Customer</p>
+                        </div>
+                    </div>
+                    <p>"I come here every morning before work. The coffee is consistently excellent and the staff remembers my order."</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/100x100" alt="Portrait of Emily Rodriguez - pastry lover" class="w-12 h-12 rounded-full object-cover">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Emily Rodriguez</h4>
+                            <p class="text-sm text-gray-600">Pastry Lover</p>
+                        </div>
+                    </div>
+                    <p>"Their almond croissant is to die for! Perfect crispy outside and soft inside. Worth every calorie!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-amber-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-amber-900">Coffee Moments</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Barista making latte art with detailed floral pattern" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Coffee beans being ground fresh in shop" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Customers enjoying coffee in cozy seating area" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Selection of fresh pastries in display case" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Cool espresso machine steaming milk" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Coffee shop exterior with stylish signage" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Specialty drink with whipped cream topping" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/500x500" alt="Colorful assortment of coffee beans from different regions" class="w-full h-48 object-cover rounded-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-amber-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Visit Us</h2>
+            
+            <div class="flex flex-col md:flex-row md:space-x-10">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h3 class="text-xl font-bold mb-6">Location & Hours</h3>
+                    <p class="mb-4"><strong>Address:</strong> 123 Coffee Lane, Your City, ST 12345</p>
+                    <p class="mb-4"><strong>Phone:</strong> (555) 123-4567</p>
+                    <p class="mb-4"><strong>Email:</strong> hello@yourcoffeeshop.com</p>
+                    
+                    <div class="mt-6">
+                        <h4 class="font-bold mb-2">Hours:</h4>
+                        <p class="mb-1">Monday - Friday: 7am - 7pm</p>
+                        <p>Saturday - Sunday: 8am - 8pm</p>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-xl font-bold mb-6">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="hover:opacity-80">
+                                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="hover:opacity-80">
+                                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-xl font-bold mb-6">Send Us a Message</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-1">Name</label>
+                            <input type="text" id="name" class="w-full p-2 bg-amber-800 border border-amber-700 rounded text-white placeholder-amber-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-1">Email</label>
+                            <input type="email" id="email" class="w-full p-2 bg-amber-800 border border-amber-700 rounded text-white placeholder-amber-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-1">Message</label>
+                            <textarea id="message" rows="4" class="w-full p-2 bg-amber-800 border border-amber-700 rounded text-white placeholder-amber-500"></textarea>
+                        </div>
+                        <button type="submit" class="bg-white text-amber-900 font-bold py-2 px-6 rounded-full hover:bg-amber-100 transition duration-300">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-950 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <img src="https://placehold.co/150x60" alt="Coffee shop logo in white version" class="mx-auto h-12 mb-6">
+            <p class="mb-4">© 2023 Your Coffee Shop. All rights reserved.</p>
+            <div class="flex justify-center space-x-4">
+                <a href="#" class="hover:text-amber-300">Privacy Policy</a>
+                <span>|</span>
+                <a href="#" class="hover:text-amber-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                menu.classList.add('flex');
+            } else {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+            }
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById('mobile-menu');
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+
+        /* Sección destacada */
+        .featured {
+            background-color: var(--secondary);
+            padding: 3rem;
+            text-align: center;
+        }
+        .featured-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Responsive */
